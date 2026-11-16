@@ -3,7 +3,7 @@ Detalles para tener en cuenta:
 
 - En el repositorio hay un código con comentarios detallados explicando qué hace cada parte; en la carpeta del programa que vamos a descargar está exactamente el mismo código, pero sin comentarios.
 
-- El link del video de explicación, el póster y las contribuciones de cada integrante en el proyecto se encuentran subidas en el repositorio.
+- El póster y las contribuciones de cada integrante en el proyecto se encuentran subidas en el repositorio.
 
 - En el repositorio también se encuentra el dataset utilizado en esta primera entrega y el dataset que vamos a utilizar en las próximas entregas.
 
