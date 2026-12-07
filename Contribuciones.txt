@@ -6,7 +6,8 @@ Contribuciones que todos los participantes desarrollamos: Ideas creativas para l
 
 Contribuciones de manera individual:
 
-Juan Miguel Berrío Cardona: Creador del repositorio y desarrollador del código en conjunto con Nelson Javier Cifuentes Albaran.
-Tomás Felipe Tijaro Aldana: Ponente técnico en el video explicativo del código de Spotify en trabajo con Samuel Sogamoso.
-Samuel Antonio Sogamoso Morales: Narrador y editor del video explicativo del codigo del datalab y tambien creador del flujograma
-Nicolas Nuñez: Realización Poster Informativo
+Juan Miguel Berrío Cardona: Creador del repositorio y desarrollador del código en conjunto con Nelson Javier Cifuentes Albaran, asi mismo participo en la creacion del video final en Arquitectura modular y separación lógica–interfaz.
+Nelson Javier Cifuentes Albaran: Desarrollador del codigo en general, participante de la parte del video Demo en vivo: gráficos de Matplotlib y botón de salida, tambien responsable de dar ideas muy importantes para el desarrollo del trabajo. 
+Tomás Felipe Tijaro Aldana: Ponente técnico en el video explicativo del código de Spotify en trabajo con Samuel Sogamoso, desarrollo la parte del video final Apertura, dataset y preguntas de la Entrega.
+Samuel Antonio Sogamoso Morales: Narrador y editor del video explicativo del codigo del datalabt, creador del flujograma y editor principal del video final tambien desarrollando la parte Demo en vivo: búsqueda, estadísticas, comparación y exportar CSV.
+Nicolas Nuñez: Creador de todos los productos creativos exigidos en cada entrega, tambien desarrollo y edito la parte fianl del video Producto creativo: conclusión visual y cierre.
