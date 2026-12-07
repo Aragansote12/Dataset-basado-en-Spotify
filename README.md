@@ -21,7 +21,7 @@ Pasos para descargar el programa.
 
 4. Descargamos todas las librerias necesarias desde nuestro terminal, con el siguiente comando:
 
-   pip install pandas matplotlib PyQt5
+   python -m pip install pandas matplotlib PyQt5
 
  5. Ejecutamos el archivo main.py y ya tenemos el programa funcionando correctamente desde la consola. :D
 
