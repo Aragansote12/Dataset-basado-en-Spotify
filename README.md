@@ -1,11 +1,9 @@
 # Dataset-basado-en-Spotify
 Detalles para tener en cuenta:
 
-- En el repositorio hay un código con comentarios detallados explicando qué hace cada parte; en la carpeta del programa que vamos a descargar está exactamente el mismo código, pero sin comentarios.
+- Las contribuciones de cada integrante en el proyecto se encuentran subidas en el repositorio.
 
-- El póster y las contribuciones de cada integrante en el proyecto se encuentran subidas en el repositorio.
-
-- En el repositorio también se encuentra el dataset utilizado en esta primera entrega y el dataset que vamos a utilizar en las próximas entregas.
+- En el repositorio tambien se encuentra el dataset utilizado en esta entrega final.
 
 Pasos para descargar el programa.
 
@@ -21,6 +19,10 @@ Pasos para descargar el programa.
 
 <img width="1919" height="961" alt="image" src="https://github.com/user-attachments/assets/2648f2fd-0775-4a1e-963d-41965887b1b8" />
 
-4. Ejecutamos el archivo main.py y ya tenemos el programa funcionando correctamente desde la consola. :D
+4. Descargamos todas las librerias necesarias desde nuestro terminal, con el siguiente comando:
+
+   pip install pandas matplotlib PyQt5
+
+ 5. Ejecutamos el archivo main.py y ya tenemos el programa funcionando correctamente desde la consola. :D
 
    <img width="1207" height="437" alt="image" src="https://github.com/user-attachments/assets/869c576b-9e90-4946-a6ff-10db7dab2b85" />
