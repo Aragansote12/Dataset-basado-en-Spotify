@@ -25,4 +25,5 @@ Pasos para descargar el programa.
 
  5. Ejecutamos el archivo main.py y ya tenemos el programa funcionando correctamente desde la consola. :D
 
-   <img width="1207" height="437" alt="image" src="https://github.com/user-attachments/assets/869c576b-9e90-4946-a6ff-10db7dab2b85" />
+<img width="1249" height="821" alt="image" src="https://github.com/user-attachments/assets/5b0cbb86-7cf8-457d-bd15-86a82d5a38a5" />
+
